@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "Id": 1,
+      "Name": "Nguyễn Văn An",
+      "Age": 18,
+      "Grade": "12A1"
+    },
+    {
+      "Id": 2,
+      "Name": "Trần Thị Bình",
+      "Age": 17,
+      "Grade": "11A2"
+    },
+    {
+      "Id": 3,
+      "Name": "Lê Hoàng Cường",
+      "Age": 16,
+      "Grade": "10A3"
+    }
+  ]
+}
