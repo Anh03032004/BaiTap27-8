@@ -14,7 +14,7 @@ namespace BaiTap27_8.Controllers
         public StudentController(IStudentService studentService, ILogger<StudentController> logger)
         {
             _studentService = studentService;
-            _logger = logger;   
+            _logger = logger;    
 
         }
         // get: api/student - lấy tất cả học sinh
