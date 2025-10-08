@@ -19,7 +19,7 @@ namespace BaiTap27_8.Controllers
         }
         // get: api/student - lấy tất cả học sinh
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<Student>>> GetStudents()
+        public async Task<ActionResult<IEnumerable<Student>>> GetStudents() 
         {
             try
             {
